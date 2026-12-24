@@ -55,12 +55,13 @@ async function pluginFetcher([_prefix, pluginId, params]: [string, string, any])
  * Examples:
  * - clock: new Date() every second
  * - countdown: Date calculation every second
+ * - holidays: cached holiday list + live countdown every second
  * - system: navigator.userAgent (static)
  * - text: static string (no updates needed)
  * 
  * All other plugins are considered "remote" and use SWR with proper caching.
  */
-const LOCAL_PLUGINS = new Set(['clock', 'countdown', 'system', 'text']);
+const LOCAL_PLUGINS = new Set(['clock', 'countdown', 'holidays', 'system', 'text']);
 
 /**
  * Hook for local/computed plugins that need frequent updates
