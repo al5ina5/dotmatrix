@@ -18,6 +18,7 @@ import { CountdownPlugin } from './countdown';
 import { WordOfDayPlugin } from './wordofday';
 import { RedditPlugin } from './reddit';
 import { CustomAPIPlugin } from './customapi';
+import { RotatingTextPlugin } from './rotatingtext';
 import { LEDPlugin } from './types';
 
 export const PLUGIN_REGISTRY: Record<string, LEDPlugin> = {
@@ -41,6 +42,7 @@ export const PLUGIN_REGISTRY: Record<string, LEDPlugin> = {
     [RedditPlugin.id]: RedditPlugin,
     [SystemPlugin.id]: SystemPlugin,
     [CustomAPIPlugin.id]: CustomAPIPlugin,
+    [RotatingTextPlugin.id]: RotatingTextPlugin,
 };
 
 export type PluginId = keyof typeof PLUGIN_REGISTRY;
